@@ -1,3 +1,1 @@
-<img width="457" height="374" alt="IMG_1121" src="https://github.com/user-attachments/assets/97b2937e-e30e-4e84-9ee9-a687eed5919c" />
-
-  <a href="https://github.com/kazumiofdaphness" target="_blank">@kazumiofdaphnes</a>
+thinks: <a href="https://github.com/yaoiautism" target="_blank">morv</a><img width="457" height="374" alt="IMG_1121" src="https://github.com/user-attachments/assets/4b052f09-2154-4fd7-badd-257790781345" />
